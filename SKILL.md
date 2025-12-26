@@ -17,28 +17,30 @@ Your complete interface for managing Ridwell recycling pickups and understanding
 
 ## Quick Reference
 
+**IMPORTANT**: The script uses a built-in virtual environment. Call the script directly (do NOT use `python` or `python3` prefix):
+
 ### Check Pickups
 ```bash
 # Next pickup with items
-python ~/.claude/skills/ridwell/scripts/ridwell_client.py next
+~/.claude/skills/ridwell/scripts/ridwell_client.py next
 
 # All upcoming pickups
-python ~/.claude/skills/ridwell/scripts/ridwell_client.py pickups
+~/.claude/skills/ridwell/scripts/ridwell_client.py pickups
 
 # Featured categories for each pickup (with alternatives)
-python ~/.claude/skills/ridwell/scripts/ridwell_client.py featured
+~/.claude/skills/ridwell/scripts/ridwell_client.py featured
 ```
 
 ### Opt In/Out
 ```bash
 # First get the event ID from pickups command, then:
-python ~/.claude/skills/ridwell/scripts/ridwell_client.py opt-in <event_id>
-python ~/.claude/skills/ridwell/scripts/ridwell_client.py opt-out <event_id>
+~/.claude/skills/ridwell/scripts/ridwell_client.py opt-in <event_id>
+~/.claude/skills/ridwell/scripts/ridwell_client.py opt-out <event_id>
 ```
 
 ### Account Info
 ```bash
-python ~/.claude/skills/ridwell/scripts/ridwell_client.py account
+~/.claude/skills/ridwell/scripts/ridwell_client.py account
 ```
 
 ## Item Classification
@@ -84,16 +86,13 @@ Refer to [faqs.md](references/faqs.md) for common procedures.
 
 ## Setup Requirements
 
-**Environment Variables** (must be set before use):
+**Environment Variables** (must be set in ~/.zshrc):
 ```bash
 export RIDWELL_EMAIL="your@email.com"
 export RIDWELL_PASSWORD="your-password"
 ```
 
-**Python Package**:
-```bash
-pip install aioridwell
-```
+**Python Package**: Already installed in the skill's virtual environment at `~/.claude/skills/ridwell/.venv/`. No additional installation needed.
 
 ## API Limitations
 

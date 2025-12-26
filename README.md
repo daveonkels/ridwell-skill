@@ -12,24 +12,14 @@ Manage your Ridwell recycling account directly through Claude Code.
 
 ## Prerequisites
 
-- Python 3.10+
 - Ridwell account with active subscription
-- `aioridwell` Python package
+- Environment variables configured
 
 ## Installation
 
-### 1. Install Python Dependencies
+The skill includes a pre-configured virtual environment with all dependencies. No pip install needed.
 
-```bash
-pip install -r ~/.claude/skills/ridwell/scripts/requirements.txt
-```
-
-Or directly:
-```bash
-pip install aioridwell
-```
-
-### 2. Set Environment Variables
+### 1. Set Environment Variables
 
 Add to your shell profile (`~/.zshrc` or `~/.bashrc`):
 
@@ -43,13 +33,15 @@ Then reload:
 source ~/.zshrc
 ```
 
-### 3. Verify Setup
+### 2. Verify Setup
 
 ```bash
-python ~/.claude/skills/ridwell/scripts/ridwell_client.py account
+~/.claude/skills/ridwell/scripts/ridwell_client.py account
 ```
 
 You should see your account information in JSON format.
+
+**Note**: Call the script directly without `python` prefix - it uses the built-in venv.
 
 ## Usage
 
